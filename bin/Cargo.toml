@@ -17,7 +17,7 @@ clap = { version = "4.6.1", features = ["derive"] }
 convertible_couch_lib = { path = "../lib"}
 
 [target.'cfg(windows)'.build-dependencies]
-windows = { version = "0.62.2", features = ["Win32_System_SystemServices"] }
+windows = { version = "0.101.0", features = ["Win32_System_SystemServices"] }
 winresource = "0.1.31"
 
 [dev-dependencies]
@@ -26,7 +26,7 @@ criterion = { version = "0.8.2", features = ["html_reports"] }
 test-case = "3.3.1"
 
 [target.'cfg(windows)'.dev-dependencies]
-windows = { version = "0.62.2", features = ["Win32_Graphics_Gdi"] }
+windows = { version = "0.101.0", features = ["Win32_Graphics_Gdi"] }
 
 [[bench]]
 name = "benchmark"
