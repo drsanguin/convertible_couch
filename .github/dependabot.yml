@@ -3,8 +3,6 @@ updates:
   - package-ecosystem: cargo
     allow:
       - dependency-type: all
-    ignore:
-      - dependency-name: windows-core
     directory: /
     schedule:
       interval: weekly
